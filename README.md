@@ -9,7 +9,7 @@
 
 ## 🌌 About Me
 
-- 🎓 B.Tech CSE (AI & ML) Graduate — Galgotias College of Engineering and Technology
+- 🎓 B.Tech CSE (AI & ML) Graduate 
 - 🧑💻 Skilled in Python, SQL, Power BI, Machine Learning & Data Visualization
 - 💡 Passionate about transforming data into actionable insights
 - 🚀 Building end-to-end analytics and machine learning projects
